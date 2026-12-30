@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "services": [
+    {
+      "id": "poliform",
+      "name": "PoliForm",
+      "subtitle": "バーチャル政党作成システム",
+      "description": "誰でも気軽に政党を立ち上げ、政策を発信できる市民向けのWebサービス。",
+      "legacyPath": "poliform.html"
+    },
+    {
+      "id": "nextkey",
+      "name": "NEXTkey",
+      "subtitle": "社内申請・精算管理システム",
+      "description": "交通費の申請・承認フローを備えた社内向けWebアプリケーション（開発中）。",
+      "legacyPath": "nextkey.html"
+    },
+    {
+      "id": "caselog",
+      "name": "CaseLog",
+      "subtitle": "案件メモ管理サービス",
+      "description": "案件情報や選考状況を整理できる小規模Webサービス。",
+      "overview": [
+        "エンジニア案件の条件・使用技術・選考状況を整理し、比較検討できる小規模Webサービスです。",
+        "案件名、単価、リモート条件、チーム規模、ステータス、メモなどを登録し、案件探しに必要な情報を一元管理できます。"
+      ],
+      "serviceUrl": "https://caselog.onrender.com",
+      "githubUrl": "https://github.com/Toyowa5296/caselog",
+      "notes": [
+        "Renderの無料プランで公開しているため、初回アクセス時に起動まで時間がかかる場合があります。",
+        "SQLiteを使用しているため、デプロイや再起動により登録データが初期化される可能性があります。"
+      ],
+      "features": [
+        "案件情報の登録",
+        "案件一覧の表示",
+        "案件詳細の表示",
+        "案件情報の編集",
+        "案件情報の削除",
+        "ステータス管理（検討中・応募済み・面談予定・見送り・参画決定）"
+      ],
+      "users": [
+        "複数の案件を比較検討しているエンジニア",
+        "案件ごとの条件や選考状況を整理したい人",
+        "単価・使用技術・リモート条件などをメモとして残したい人"
+      ],
+      "stack": [
+        "バックエンド：Go",
+        "Webフレームワーク：Gin",
+        "データベース：SQLite",
+        "画面：HTML / CSS",
+        "ホスティング：Render"
+      ],
+      "purpose": "GoによるWebアプリケーション開発の学習を目的として作成しました。ルーティング、HTMLテンプレートの表示、SQLiteへの保存、登録・一覧・詳細・編集・削除といった基本的なCRUD処理を実装し、小規模ながらWebサービスとして一通り動作する構成を意識しています。",
+      "ai": "CaseLogの開発にはAIツールを活用し、サービス構成の検討やGo/Ginの実装方針、画面文言の作成などをサポートさせながら開発しました。"
+    },
+    {
+      "id": "vba-64bit-checker",
+      "name": "VBA 64bit Checker",
+      "subtitle": "VBA互換性チェックツール",
+      "description": "VBAコードを解析し、64bit版Officeへの移行時に修正が必要な箇所を確認できるWebサービス。",
+      "overview": [
+        "VBAのWindows API宣言を解析し、64bit版Officeへの移行時に修正が必要な箇所を確認できるWebサービスです。",
+        "VBAコードを貼り付けるだけで、PtrSafeの不足やポインタ型の問題候補を検出し、修正理由と修正コードの候補を表示します。"
+      ],
+      "serviceUrl": "https://toyowa5296.github.io/vba-64bit-checker/",
+      "githubUrl": "https://github.com/Toyowa5296/vba-64bit-checker",
+      "notes": [
+        "入力したコードはブラウザ内で処理され、外部に送信されません。",
+        "静的解析によるチェックツールのため、すべてのAPIや構文の互換性を保証するものではありません。修正後は実環境での検証が必要です。"
+      ],
+      "features": [
+        "VBAコードの入力および静的解析",
+        "Declare文のPtrSafe不足の検出",
+        "登録済みWindows APIのポインタ型・ハンドル型のチェック",
+        "基本的な条件コンパイル（VBA7・Win64など）の判定",
+        "問題箇所の行番号・修正理由の表示",
+        "修正候補コードの表示およびコピー"
+      ],
+      "users": [
+        "AccessやExcel VBAの保守開発を担当するエンジニア",
+        "32bit版Officeから64bit版Officeへの移行を担当する人",
+        "Windows API宣言の互換性を効率的に確認したい人"
+      ],
+      "stack": [
+        "フロントエンド：HTML / CSS / JavaScript",
+        "解析処理：JavaScriptによる静的解析",
+        "ソースコード管理：GitHub",
+        "ホスティング：GitHub Pages"
+      ],
+      "purpose": "実務で経験したAccess VBAの64bit対応をきっかけに、Windows API宣言の調査や修正箇所の特定を効率化することを目的として作成しました。サーバーやデータベースを必要とせず、ブラウザ内だけで動作するWebサービスとして構成しています。",
+      "ai": "本サービスは、実務経験をもとに要件や判定方針を検討し、ChatGPTを活用して設計、実装、テスト、GitHubへの登録、公開を行いました。AIによる開発と人による仕様判断・動作確認を組み合わせた開発プロセスを実践しています。"
+    }
+  ]
+}
