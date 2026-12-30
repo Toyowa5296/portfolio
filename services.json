@@ -6,14 +6,18 @@
       "name": "PoliForm",
       "subtitle": "バーチャル政党作成システム",
       "description": "誰でも気軽に政党を立ち上げ、政策を発信できる市民向けのWebサービス。",
-      "legacyPath": "poliform.html"
+      "overview": [
+        "誰でも気軽に政党を立ち上げ、政策を発信できる市民向けのWebサービス。"
+      ]
     },
     {
       "id": "nextkey",
       "name": "NEXTkey",
       "subtitle": "社内申請・精算管理システム",
       "description": "交通費の申請・承認フローを備えた社内向けWebアプリケーション（開発中）。",
-      "legacyPath": "nextkey.html"
+      "overview": [
+        "交通費の申請・承認フローを備えた社内向けWebアプリケーション（開発中）。"
+      ]
     },
     {
       "id": "caselog",
